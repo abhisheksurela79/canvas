@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Yaldevi:wght@200..700&display=swap');
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Black Italic.otf') format('opentype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Bold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Bold Italic.otf') format('opentype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Heavy.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Light Italic.otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Medium Italic.otf') format('opentype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Regular Italic.otf') format('opentype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas SemiBold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas SemiBold Italic.otf') format('opentype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Thin.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'New Kansas';
+    src: url('../fonts/new-kansas/New Kansas Thin Italic.otf') format('opentype');
+    font-weight: 100;
+    font-style: italic;
+}
+
+
+
+.font-new-kansas {
+    font-family: 'New Kansas', sans-serif; 
+}
+
+.font-yaldevi {
+    font-family: "Yaldevi", serif;
+  }
